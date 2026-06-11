@@ -1,0 +1,15 @@
+# Keep this showcase repo free of private application material.
+.env
+.env.*
+*.pem
+*.p12
+*.jks
+*.key
+*.db
+*.sqlite
+*.log
+.vercel/
+.oracle-wallet/
+node_modules/
+.next/
+__pycache__/
